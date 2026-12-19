@@ -2,6 +2,8 @@
 
 TradeFlow is a full-stack paper trading web app for the Indian stock market (NSE). Users can sign up, get ₹10,00,000 in virtual cash, buy and sell stocks, track profit and loss, manage a watchlist, and check the leaderboard.
 
+**Live Demo:** https://trade-on-psi.vercel.app
+
 ## Features
 - User register, login, and JWT authentication (plus a demo account button)
 - Market terminal with live-updating NSE stock prices, search, and a simple SVG price chart
